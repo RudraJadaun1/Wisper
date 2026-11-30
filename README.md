@@ -1,5 +1,8 @@
 # Wisper 2.0.8
 
+<img width="1346" height="1078" alt="image" src="https://github.com/user-attachments/assets/ccf2f614-9740-40a7-a238-cfa45630ffde" />
+
+
 **An ESP8266-powered desk companion with an OLED interface, Wi-Fi tools, weather and air-quality information, alarms, mini games, robotic eyes, and a Gemini-powered Q&A assistant.**
 
 - **Repository:** [RudraJadaun1/Wisper](https://github.com/RudraJadaun1/Wisper)
