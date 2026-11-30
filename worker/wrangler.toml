@@ -1,6 +1,0 @@
-name = "wisper-gemini-proxy"
-main = "src/index.js"
-compatibility_date = "2026-11-01"
-
-[vars]
-GEMINI_MODEL = "gemini-3.5-flash-lite"
