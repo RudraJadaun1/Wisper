@@ -1,6 +1,0 @@
-secrets.h
-data/certs.ar
-data/certs.idx
-*.bin
-*.elf
-build/
